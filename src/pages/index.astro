@@ -104,17 +104,23 @@ import { timeline, projects, experiments } from '../data/portfolio';
 
             <div class="projects-container">
 
-                <h2 class="headline" style="text-align: center; margin-bottom: clamp(2.5rem, 4vw, 3.5rem); margin-inline: auto;">
+                <div class="projects-heading">
+                  <span class="projects-eyebrow">TRABALHOS SELECIONADOS / 2026</span>
+                  <div class="projects-heading-row">
+                <h2 class="headline">
 
                     Projetos que eu já <span>criei</span>
 
                 </h2>
+                  <p>Ideias transformadas em experiências digitais. Explore os projetos e veja cada um em funcionamento.</p>
+                  </div>
+                </div>
 
 
 
                 <div class="projects-grid">
 
-                    {projects.map((project) => <ProjectCard {...project} />)}
+                    {projects.map((project, index) => <ProjectCard {...project} index={index + 1} />)}
 
                 </div>
 

@@ -25,6 +25,24 @@ export const timeline = [
 
 export const projects = [
   {
+    href: 'https://punkllette.github.io/cabenomes/',
+    accessibleLabel: 'Acessar CabeNomes — mini webapp de finanças em português',
+    accentRgb: '94, 210, 174',
+    svg: 'assets/overview/assets/cabenomes-preview.svg',
+    webp: '',
+    png: '',
+    width: 1200,
+    height: 800,
+    alt: 'Prévia ilustrativa do projeto CabeNomes, mini webapp de finanças',
+    fallback: '',
+    company: 'CABENOMES · PROJETO AUTORAL',
+    year: '2026',
+    action: 'ABRIR WEBAPP',
+    titleTop: 'CabeNomes',
+    titleBottom: 'Finanças',
+    description: 'Mini webapp de finanças em português brasileiro, criado com Manus AI. Desenvolvi a landing page no VS Code com TypeScript e React.js.',
+  },
+  {
     href: 'https://eter.auveloir.com/',
     accessibleLabel: 'Acessar projeto Éter — Caneta Inteligente',
     featured: true,

@@ -72,24 +72,6 @@ function initializePortfolio() {
     }
   };
 
-  if (window.matchMedia('(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)').matches) {
-    main.querySelectorAll<HTMLElement>('.project-card').forEach((card) => {
-      card.addEventListener('mousemove', (event) => {
-        const rect = card.getBoundingClientRect();
-        const x = event.clientX - rect.left;
-        const y = event.clientY - rect.top;
-        card.style.setProperty('--mouse-x', `${x}px`);
-        card.style.setProperty('--mouse-y', `${y}px`);
-        const rotateX = ((y - rect.height / 2) / (rect.height / 2)) * -10;
-        const rotateY = ((x - rect.width / 2) / (rect.width / 2)) * 10;
-        card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
-      }, { signal: controller.signal });
-      card.addEventListener('mouseleave', () => {
-        card.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg)';
-      }, { signal: controller.signal });
-    });
-  }
-
   let progressFrame = 0;
   const scheduleProgress = () => {
     if (progressFrame) return;
