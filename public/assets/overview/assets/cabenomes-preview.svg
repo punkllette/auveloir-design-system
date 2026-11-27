@@ -1,19 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
-  <title id="title">CabeNomes</title>
-  <desc id="desc">Prévia ilustrativa para o mini webapp de finanças CabeNomes</desc>
+  <title id="title">Cabe No Mês</title>
+  <desc id="desc">Prévia ilustrativa para o aplicativo de finanças Cabe No Mês</desc>
   <defs>
-    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#102c2b"/><stop offset="1" stop-color="#071414"/></linearGradient>
-    <linearGradient id="panel" x2="1" y2="1"><stop stop-color="#19413c"/><stop offset="1" stop-color="#102a29"/></linearGradient>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#172235"/><stop offset="1" stop-color="#0b1427"/></linearGradient>
+    <linearGradient id="panel" x2="1" y2="1"><stop stop-color="#1e3157"/><stop offset="1" stop-color="#14233f"/></linearGradient>
   </defs>
   <rect width="1200" height="800" fill="url(#bg)"/>
-  <circle cx="1060" cy="110" r="310" fill="#5ed2ae" opacity=".08"/>
-  <circle cx="110" cy="720" r="260" fill="#5ed2ae" opacity=".05"/>
-  <rect x="104" y="100" width="992" height="600" rx="30" fill="url(#panel)" stroke="#5ed2ae" stroke-opacity=".3"/>
-  <path d="M104 176h992" stroke="#5ed2ae" stroke-opacity=".19"/>
-  <circle cx="145" cy="139" r="8" fill="#5ed2ae"/><circle cx="173" cy="139" r="8" fill="#5ed2ae" opacity=".5"/><circle cx="201" cy="139" r="8" fill="#5ed2ae" opacity=".25"/>
-  <text x="148" y="310" fill="#5ed2ae" font-family="Arial,sans-serif" font-size="24" letter-spacing="7">MINI WEBAPP DE FINANÇAS</text>
-  <text x="142" y="420" fill="#f2fff9" font-family="Arial,sans-serif" font-weight="700" font-size="104">CabeNomes</text>
-  <path d="M149 475h840" stroke="#5ed2ae" stroke-opacity=".35"/>
-  <text x="148" y="546" fill="#d7efe7" font-family="Arial,sans-serif" font-size="32">Finanças em português brasileiro</text>
-  <text x="148" y="630" fill="#8dbbad" font-family="Arial,sans-serif" font-size="22" letter-spacing="2">MANUS AI  ·  TYPESCRIPT  ·  REACT.JS</text>
+  <circle cx="1060" cy="110" r="310" fill="#75a0ff" opacity=".1"/>
+  <circle cx="110" cy="720" r="260" fill="#75a0ff" opacity=".06"/>
+  <rect x="104" y="100" width="992" height="600" rx="30" fill="url(#panel)" stroke="#75a0ff" stroke-opacity=".35"/>
+  <path d="M104 176h992" stroke="#75a0ff" stroke-opacity=".23"/>
+  <circle cx="145" cy="139" r="8" fill="#75a0ff"/><circle cx="173" cy="139" r="8" fill="#75a0ff" opacity=".5"/><circle cx="201" cy="139" r="8" fill="#75a0ff" opacity=".25"/>
+  <text x="148" y="310" fill="#a9c1ff" font-family="Arial,sans-serif" font-size="24" letter-spacing="7">PLANEJAMENTO FINANCEIRO</text>
+  <text x="142" y="420" fill="#eef2f7" font-family="Arial,sans-serif" font-weight="700" font-size="104">Cabe No Mês</text>
+  <path d="M149 475h840" stroke="#75a0ff" stroke-opacity=".4"/>
+  <text x="148" y="546" fill="#dfe8ff" font-family="Arial,sans-serif" font-size="32">Planeje até a próxima entrada</text>
+  <text x="148" y="630" fill="#a9c1ff" font-family="Arial,sans-serif" font-size="22" letter-spacing="2">PREVISÃO  ·  SIMULAÇÃO  ·  JORNADA</text>
 </svg>

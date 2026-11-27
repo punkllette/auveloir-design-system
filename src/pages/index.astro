@@ -120,7 +120,7 @@ import { timeline, projects, experiments } from '../data/portfolio';
 
                 <div class="projects-grid">
 
-                    {projects.map((project, index) => <ProjectCard {...project} index={index + 1} />)}
+                    {projects.map((project, index) => <ProjectCard {...project} index={index + 1} total={projects.length} />)}
 
                 </div>
 

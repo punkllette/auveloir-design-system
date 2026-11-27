@@ -5,7 +5,7 @@ interface Props {
   featured?: boolean;
   accentRgb: string;
   webp: string;
-  svg?: string;
+  image?: string;
   png: string;
   width: number;
   height: number;
@@ -18,24 +18,24 @@ interface Props {
   titleBottom: string;
   description: string;
   index: number;
+  total: number;
+  imageFit?: 'cover' | 'contain';
 }
 
 const {
-  href, accessibleLabel, featured = false, accentRgb, webp, svg, png, width, height,
-  alt, fallback, company, year, action, titleTop, titleBottom, description, index,
+  href, accessibleLabel, featured = false, accentRgb, webp, image, png, width, height,
+  alt, fallback, company, year, action, titleTop, titleBottom, description, index, total, imageFit = 'cover',
 } = Astro.props;
 const imageWidths = [...new Set([480, 800, 1200, width].filter((size) => size <= width))];
 const imageSet = (format: string) => imageWidths.map((size) => `${webp.replace('.webp', `-${size}.${format}`)} ${size}w`).join(', ');
-// Account for object-fit: cover: the tall desktop cards need more pixels than
-// their narrow image wrapper suggests. Mobile cards have a fixed 240px image.
 const imageSizes = '(max-width: 700px) calc(100vw - 48px), (max-width: 1100px) calc(50vw - 48px), 620px';
 const imageError = `this.onerror=null; this.parentElement.querySelectorAll('source').forEach(source => source.remove()); this.removeAttribute('srcset'); this.src=${JSON.stringify(fallback)};`;
 ---
-<a href={href} target="_blank" rel="noopener noreferrer" class={featured ? 'project-card featured' : 'project-card'} style={`--accent-rgb: ${accentRgb};`} aria-label={accessibleLabel}>
+<a href={href} target="_blank" rel="noopener noreferrer" class={featured ? 'project-card featured' : 'project-card'} style={`--accent-rgb: ${accentRgb}; --project-image-fit: ${imageFit};`} aria-label={accessibleLabel}>
   <div class="project-img-wrapper">
-    <span class="project-index" aria-hidden="true">{String(index).padStart(2, '0')} / 04</span>
-    {svg ? (
-      <img src={svg} width={width} height={height} loading="lazy" decoding="async" alt={alt} />
+    <span class="project-index" aria-hidden="true">{String(index).padStart(2, '0')} / {String(total).padStart(2, '0')}</span>
+    {image ? (
+      <img src={image} width={width} height={height} loading="lazy" decoding="async" alt={alt} />
     ) : (
       <picture>
         <source srcset={imageSet('avif')} sizes={imageSizes} type="image/avif" />
@@ -52,7 +52,7 @@ const imageError = `this.onerror=null; this.parentElement.querySelectorAll('sour
       <span class="company">{company}</span>
       <span class="year">{year}</span>
     </div>
-    <h3 class="project-title">{titleTop} <span>{titleBottom}</span></h3>
+    <h3 class="project-title">{titleTop}{titleBottom && <span> {titleBottom}</span>}</h3>
     <p class="project-desc">{description}</p>
     <span class="project-action" aria-hidden="true">{action} <span>↗</span></span>
   </div>
